@@ -41,4 +41,4 @@ Actively maintained. See the in-app project hub for a live breakdown of what's s
 ## ❤️ Credits
 
 **Mass Effect Infiltrator: Resurrection**
-Presented with Love by **Parsa Seifi**
+Presented only with Love by **Parsa Seifi**
