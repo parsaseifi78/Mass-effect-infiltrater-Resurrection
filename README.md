@@ -1,7 +1,5 @@
 # Mass Effect Infiltrator: Resurrection
 
-**Presented with Love by Parsa Seifi**
-
 A 64-bit Android revival of *Mass Effect Infiltrator*, rebuilt to run smoothly on modern devices with a set of gameplay and quality-of-life mods layered on top.
 
 ---
