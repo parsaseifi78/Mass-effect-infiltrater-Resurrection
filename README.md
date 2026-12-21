@@ -36,6 +36,8 @@ https://drive.google.com/file/d/1VioByuS9kvy3NAd4ypvp8eGujuW35voX/view?usp=drive
 
 Actively maintained. See the in-app project hub for a live breakdown of what's shipped, what's in progress, and what's been tried and set aside.
 
+https://mass-effect-mod-project-hub-meol1w.v2.appdeploy.ai/
+
 ---
 
 ## ❤️ Credits
