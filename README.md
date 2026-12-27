@@ -20,6 +20,7 @@ A 64-bit Android revival of *Mass Effect Infiltrator*, rebuilt to run smoothly o
 ### Gameplay
 - **Added-on Menu** — toggle infinite ammo, remove weapon overheating, adjust ability cooldowns, and enable cloak options on demand and more.
 - **Reworked Charge ability** — a wider auto-lock range and cone, so Charge reliably grabs the target you're aiming at instead of whiffing past nearby enemies.
+- **Smoother Walk-Running transition and limitless** — It was Always laggy tried to make it at least enduring.
 - **Dual-character campaign support** — both Randall and the Turian ally are fully playable across the main campaign *and* the bonus missions.
 - **Armor and helmet appearance override** — keep the look you want while still equipping other gear for its stat bonuses.
 
