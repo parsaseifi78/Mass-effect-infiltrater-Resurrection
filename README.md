@@ -9,9 +9,6 @@ A 64-bit Android revival of *Mass Effect Infiltrator*, rebuilt to run smoothly o
 *Mass Effect Infiltrator* and all related characters, assets, and trademarks are the property of **Electronic Arts (EA)** and **BioWare**. This is an unofficial, fan-made modification project created for personal and educational purposes only. It is **not affiliated with, endorsed by, or connected to EA or BioWare in any way**. No original game files are distributed with this project beyond what the user already owns. All rights to the original game remain with their respective owners.
 
 ---
-## 🫟 DOWNLOAD
-
-https://drive.google.com/file/d/1VioByuS9kvy3NAd4ypvp8eGujuW35voX/view?usp=drivesdk
 
 ## ✨ Features
 
@@ -39,6 +36,9 @@ Actively maintained. See the in-app project hub for a live breakdown of what's s
 https://mass-effect-mod-project-hub-meol1w.v2.appdeploy.ai/
 
 ---
+## 🫟 DOWNLOAD
+
+https://drive.google.com/file/d/1VioByuS9kvy3NAd4ypvp8eGujuW35voX/view?usp=drivesdk
 
 ## ❤️ Credits
 
