@@ -39,7 +39,7 @@ https://mass-effect-mod-project-hub-meol1w.v2.appdeploy.ai/
 ---
 ## 🫟 DOWNLOAD
 
-https://drive.google.com/file/d/1VioByuS9kvy3NAd4ypvp8eGujuW35voX/view?usp=drivesdk
+https://drive.google.com/file/d/1xmEHKMpYB4Rki0u9YNLsmGpntxnTab4v/view?usp=drivesdk
 
 ## ❤️ Credits
 
