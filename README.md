@@ -44,4 +44,4 @@ https://drive.google.com/file/d/1xmEHKMpYB4Rki0u9YNLsmGpntxnTab4v/view?usp=drive
 ## ❤️ Credits
 
 **Mass Effect Infiltrator: Resurrection**
-Presented only in Love by **Parsa Seifi**
+Presented only in Love
