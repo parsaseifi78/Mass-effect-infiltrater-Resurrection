@@ -32,7 +32,7 @@ A 64-bit Android revival of *Mass Effect Infiltrator*, rebuilt to run smoothly o
 
 ## 📦 Status
 
-Actively maintained. See the in-app project hub for a live breakdown of what's shipped, what's in progress, and what's been tried and set aside.
+See the in-app project hub for a live breakdown of what's shipped, what's in progress, and what's been tried and set aside.
 
 https://mass-effect-mod-project-hub-meol1w.v2.appdeploy.ai/
 
