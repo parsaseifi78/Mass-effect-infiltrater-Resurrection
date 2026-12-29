@@ -1,5 +1,7 @@
 # Mass Effect Infiltrator: Resurrection
 
+![Project Icon](icon.png)
+
 A 64-bit Android revival of *Mass Effect Infiltrator*, rebuilt to run smoothly on modern devices with a set of gameplay and quality-of-life mods layered on top.
 
 ---
