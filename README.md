@@ -37,11 +37,9 @@ See the in-app project hub for a live breakdown of what's shipped, what's in pro
 https://mass-effect-mod-project-hub-meol1w.v2.appdeploy.ai/
 
 ---
-## 🫟 DOWNLOAD
-
-https://drive.google.com/file/d/1xmEHKMpYB4Rki0u9YNLsmGpntxnTab4v/view?usp=drivesdk
 
 ## ❤️ Credits
 
 **Mass Effect Infiltrator: Resurrection**
+
 Presented only in Love
